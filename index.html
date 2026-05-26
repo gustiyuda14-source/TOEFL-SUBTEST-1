@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>English Quiz — Subject-Verb Agreement D'AJIKS AKADEMI</title>
+  <title>TOEFL Skill 1 &amp; 2 — Object of Preposition &amp; Appositive</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -898,16 +898,16 @@
   <div class="deco-ring"></div>
 
   <div class="login-card">
-    <div class="login-badge">Paket 1 &middot; Bagian A &middot; Exercise</div>
-    <h1 class="login-title">Subject-Verb<br><span class="accent">Agreement</span></h1>
+    <div class="login-badge">Paket 1 &middot; Skill 1 &amp; 2 &middot; Evaluation</div>
+    <h1 class="login-title">TOEFL<br><span class="accent">Skill 1 &amp; 2</span></h1>
     <p class="login-subtitle">
-      Uji kemampuanmu dari pertemuan sebelumnya<br>
-      Mentor : MRr. Billy
+      Object of Preposition &amp; Appositive<br>
+      Mentor : Mr. Billy
     </p>
 
     <div class="quiz-meta-row">
       <div class="meta-cell">
-        <span class="meta-val">6</span>
+        <span class="meta-val">25</span>
         <span class="meta-lbl">Soal</span>
       </div>
       <div class="meta-cell">
@@ -934,7 +934,7 @@
 
     <button class="start-btn" onclick="startQuiz()">Mulai Latihan &rarr;</button>
 
-    <p class="login-foot">Paket 1 &middot; Bagian A &middot; Exercise &middot; Choose the correct answer</p>
+    <p class="login-foot">Paket 1 &middot; Evaluation &middot; Skill 1 &amp; 2 &middot; Choose the correct answer</p>
   </div>
 </div>
 
@@ -945,7 +945,7 @@
   <header class="quiz-header">
     <div class="hdr-brand">English<span class="g">Quiz</span></div>
     <div class="hdr-center">
-      <span class="hdr-prog-text" id="hdr-prog">0 / 6</span>
+      <span class="hdr-prog-text" id="hdr-prog">0 / 25</span>
       <div class="hdr-track"><div class="hdr-fill" id="hdr-fill"></div></div>
     </div>
     <div class="hdr-student">
@@ -986,7 +986,7 @@
     <div class="score-box">
       <div class="score-ring">
         <span class="score-n" id="r-score">0</span>
-        <span class="score-d">dari 6</span>
+        <span class="score-d">dari 25</span>
       </div>
       <div class="score-stats">
         <div class="sstat">
@@ -1013,101 +1013,353 @@
 const QUESTIONS = [
   {
     id: 1,
-    raw: "Here ___ a bunch of flowers for you from the man over there.",
-    opts: ["Are", "Is", "Does", "Was", "Were"],
-    answer: "Is",
+    raw: "___, we will meet again.",
+    opts: ["Later", "After lunch", "Really", "Come and", "To"],
+    answer: "After lunch",
     pemb: `
-      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Is</strong></span></div>
-      <p><strong>Konsep: Inverted Sentence + Collective Noun (Singular)</strong></p><br>
-      <p>Kalimat ini menggunakan pola inversi <em>"Here + verb + subject"</em>. Subjek yang sebenarnya bukan "here", melainkan <strong>"a bunch of flowers"</strong>.</p><br>
-      <p>Dalam bahasa Inggris, <strong>"bunch"</strong> adalah <em>collective noun</em> (kata benda kolektif) yang diperlakukan sebagai subjek <strong>tunggal (singular)</strong>. Walaupun "flowers" berbentuk jamak, kata penentu keselarasan verba adalah <strong>"bunch"</strong>.</p><br>
-      <p>Karena subjeknya singular dan kalimat bersifat deskriptif (bukan past), verba yang tepat adalah <strong>"is"</strong>.</p><br>
-      <p>&#10003; <em>Here <strong>is</strong> a bunch of flowers for you from the man over there.</em></p>
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>After lunch</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Frasa Preposisi sebagai Keterangan Waktu</strong></p><br>
+      <p><strong>"After lunch"</strong> adalah <em>prepositional phrase</em> (frasa preposisi) yang terdiri dari preposisi <strong>"after"</strong> dan objek preposisi <strong>"lunch."</strong></p><br>
+      <p>Dalam Skill 1, frasa preposisi berfungsi sebagai keterangan waktu/tempat dan <strong>TIDAK dapat menjadi subjek kalimat.</strong> Subjek asli kalimat adalah <strong>"we."</strong></p><br>
+      <p>Pilihan lain tidak membentuk frasa preposisi yang gramatikal: "Later" dan "Really" adalah adverbia, "Come and" adalah fragmen imperatif, "To" adalah preposisi yang berdiri sendiri tanpa objek.</p><br>
+      <p>&#10003; <em><strong>After lunch,</strong> we will meet again.</em></p>
     `
   },
   {
     id: 2,
-    raw: "There ___ an apple or a mango to eat when you get home.",
-    opts: ["Are", "Is", "Does", "Was", "Were"],
+    raw: "According to my friends, Math ___ easy.",
+    opts: ["Are", "Is", "Really", "So", "Too"],
     answer: "Is",
     pemb: `
       <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Is</strong></span></div>
-      <p><strong>Konsep: Konjungsi "Or" — Aturan Proksimitas (Proximity Rule)</strong></p><br>
-      <p>Ketika dua subjek dihubungkan oleh <strong>"or"</strong> (atau "nor"), verba disesuaikan dengan subjek yang letaknya <strong>paling dekat</strong> dengan verba.</p><br>
-      <p>Dalam kalimat ini, pola kalimatnya adalah <em>"There + verb + subject"</em>. Dua subjek adalah <strong>"apple"</strong> dan <strong>"mango"</strong>. Subjek yang paling dekat dengan verba adalah <strong>"mango"</strong> (singular).</p><br>
-      <p>Rumus: A <em>or</em> B &rarr; verba sesuai B. &nbsp;&nbsp; "mango" (singular) &rarr; <strong>"is"</strong>.</p><br>
-      <p>&#10003; <em>There <strong>is</strong> an apple or a mango to eat when you get home.</em></p>
+      <p><strong>Konsep: Skill 1 — Objek Preposisi Bukan Subjek</strong></p><br>
+      <p><strong>"According to my friends"</strong> adalah frasa preposisi. Objek preposisinya adalah <strong>"my friends"</strong> (plural). Namun, "my friends" <strong>TIDAK bisa menjadi subjek</strong> kalimat ini — ia hanya keterangan sumber.</p><br>
+      <p>Subjek asli kalimat adalah <strong>"Math"</strong> (singular). Untuk subjek singular dalam Simple Present Tense, verba yang digunakan adalah <strong>"is."</strong></p><br>
+      <p>Pilihan "Are" salah karena digunakan untuk subjek plural. Pilihan C, D, E (Really, So, Too) bukan verba.</p><br>
+      <p>&#10003; <em>According to my friends, Math <strong>is</strong> easy.</em></p>
     `
   },
   {
     id: 3,
-    raw: "Some politician ___ the inauguration ceremony every year.",
-    opts: ["Attended", "Attend", "Attends", "Attending", "Was attending"],
-    answer: "Attends",
+    raw: "Without many activities, student ___.",
+    opts: ["Feeling bored", "Feel bored", "Feels bored", "Is feel bored", "Are feel bored"],
+    answer: "Feels bored",
     pemb: `
-      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Attends</strong></span></div>
-      <p><strong>Konsep: Simple Present Tense + Subjek Singular Orang Ketiga</strong></p><br>
-      <p><strong>"Some politician"</strong> di sini merujuk pada <em>seorang politisi tertentu</em> (singular), bukan banyak politisi.</p><br>
-      <p>Keterangan waktu <strong>"every year"</strong> menunjukkan kebiasaan atau rutinitas yang berulang &rarr; menggunakan <strong>Simple Present Tense</strong>.</p><br>
-      <p>Untuk subjek orang ketiga tunggal (he / she / it), Simple Present Tense menambahkan akhiran <strong>-s / -es</strong> pada kata kerja dasar:</p>
-      <p style="margin:8px 0">&nbsp;&nbsp;&nbsp; attend + s = <strong>attends</strong></p>
-      <p>Opsi <em>"Attended"</em> = Simple Past; <em>"Attending"</em> = Present Participle (tidak bisa berdiri sendiri); <em>"Was attending"</em> = Past Continuous — ketiganya tidak sesuai konteks "every year".</p><br>
-      <p>&#10003; <em>Some politician <strong>attends</strong> the inauguration ceremony every year.</em></p>
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Feels bored</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Subjek Singular Setelah Frasa Preposisi</strong></p><br>
+      <p><strong>"Without many activities"</strong> adalah frasa preposisi. Objek preposisinya <strong>"many activities"</strong> bukan subjek kalimat.</p><br>
+      <p>Subjek asli adalah <strong>"student"</strong> (singular, orang ketiga). Untuk subjek singular dalam Simple Present Tense, kata kerja mendapat akhiran <strong>-s</strong>: feel &rarr; <strong>feels.</strong></p><br>
+      <p>"Feel bored" salah (tanpa -s untuk singular). "Feeling bored" adalah participle yang butuh auxiliary verb. "Is feel" dan "Are feel" adalah konstruksi ganda yang tidak gramatikal.</p><br>
+      <p>&#10003; <em>Without many activities, student <strong>feels bored.</strong></em></p>
     `
   },
   {
     id: 4,
-    raw: "A lot of stars ___ in the sky for a moment like this.",
-    opts: ["Shines", "Shine", "Shinning", "Was shinning", "Were shinning"],
-    answer: "Were shinning",
+    raw: "Behind this room, ___ saw the dead body.",
+    opts: ["Which very dirty", "Has been", "For sometimes", "The police", "Is"],
+    answer: "The police",
     pemb: `
-      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Were shinning</strong></span></div>
-      <p><strong>Konsep: Past Continuous Tense + Subjek Plural</strong></p><br>
-      <p><strong>"A lot of stars"</strong> menggunakan kata benda yang dapat dihitung dalam bentuk jamak (<em>countable plural noun</em>), sehingga memerlukan verba <strong>plural</strong>.</p><br>
-      <p>Frasa <strong>"for a moment like this"</strong> mengacu pada suatu momen tertentu yang sedang berlangsung di masa lampau &rarr; menggunakan <strong>Past Continuous Tense</strong>.</p><br>
-      <p>Rumus Past Continuous Tense:<br>
-      &nbsp;&nbsp;&nbsp; Singular &rarr; <em>was + V-ing</em><br>
-      &nbsp;&nbsp;&nbsp; Plural &rarr; <em><strong>were</strong> + V-ing</em></p><br>
-      <p>Karena subjek "stars" adalah plural, maka: <strong>were shinning (were shining)</strong>.</p><br>
-      <p>Catatan: <em>"Was shinning"</em> salah karena digunakan untuk subjek singular, sedangkan <em>"Shine/Shines"</em> adalah Simple Present yang tidak sesuai konteks.</p><br>
-      <p>&#10003; <em>A lot of stars <strong>were shining</strong> in the sky for a moment like this.</em></p>
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The police</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Frasa Preposisi Membutuhkan Subjek Nyata</strong></p><br>
+      <p><strong>"Behind this room"</strong> adalah frasa preposisi (preposisi: <em>behind</em>, objek: <em>this room</em>). Frasa ini hanya berfungsi sebagai keterangan tempat dan <strong>tidak bisa menjadi subjek.</strong></p><br>
+      <p>Blank membutuhkan <em>real subject</em> (subjek yang nyata). Hanya <strong>"The police"</strong> yang merupakan noun phrase yang dapat menjadi subjek kalimat aktif dengan verba "saw."</p><br>
+      <p>"Which very dirty" dan "For sometimes" bukan subjek valid. "Has been" dan "Is" adalah verba, bukan subjek.</p><br>
+      <p>&#10003; <em>Behind this room, <strong>the police</strong> saw the dead body.</em></p>
     `
   },
   {
     id: 5,
-    raw: "A bouquet of flowers ___ to the wedding ceremony a few days ago.",
-    opts: ["Is transported", "Are transported", "Transport", "Was transported", "Were transported"],
-    answer: "Was transported",
+    raw: "___, the police will investigate the case.",
+    opts: ["The department", "Law enforcers", "Since many people interested", "Has been interested", "Is interested"],
+    answer: "Law enforcers",
     pemb: `
-      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Was transported</strong></span></div>
-      <p><strong>Konsep: Passive Voice (Simple Past) + Subjek Singular</strong></p><br>
-      <p>Subjek utama kalimat ini adalah <strong>"a bouquet"</strong> (singular). Frasa "of flowers" hanya berfungsi sebagai keterangan jenis — tidak mengubah subjek menjadi plural.</p><br>
-      <p>Keterangan waktu <strong>"a few days ago"</strong> menunjukkan waktu yang telah lampau &rarr; menggunakan <strong>Simple Past Tense</strong>.</p><br>
-      <p>Kalimat ini berbentuk <strong>pasif (passive voice)</strong> karena buket bunga adalah objek yang "diangkut" (bukan pelaku aksi).</p><br>
-      <p>Rumus Passive Voice Simple Past:<br>
-      &nbsp;&nbsp;&nbsp; Singular &rarr; <em><strong>was</strong> + past participle</em><br>
-      &nbsp;&nbsp;&nbsp; Plural &rarr; <em>were + past participle</em></p><br>
-      <p>Karena subjek singular: <strong>was + transported = was transported</strong>.</p><br>
-      <p>&#10003; <em>A bouquet of flowers <strong>was transported</strong> to the wedding ceremony a few days ago.</em></p>
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Law enforcers</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive (Penyemat)</strong></p><br>
+      <p>Koma setelah blank menunjukkan adanya <em>appositive phrase</em>. <strong>"Law enforcers"</strong> berfungsi sebagai appositive untuk <strong>"the police"</strong> — keduanya merujuk pada entitas yang sama.</p><br>
+      <p>Struktur lengkap: <em>"Law enforcers, the police will investigate the case."</em> = Penegak hukum, yaitu polisi, akan menyelidiki kasus ini.</p><br>
+      <p>"The department" tidak logis sebagai appositive untuk "the police." Pilihan C, D, E adalah frasa verba yang tidak dapat mengisi posisi appositive sebelum koma.</p><br>
+      <p>&#10003; <em><strong>Law enforcers,</strong> the police will investigate the case.</em></p>
     `
   },
   {
     id: 6,
-    raw: "A stack of books ___ into ashes during the fire accident.",
-    opts: ["Turned", "Turns", "Turning", "Turn", "Turnage"],
-    answer: "Turned",
+    raw: "Till the rain comes, ___ keep my clothes outside.",
+    opts: ["I", "My friend", "It", "Sometime", "Always"],
+    answer: "I",
     pemb: `
-      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Turned</strong></span></div>
-      <p><strong>Konsep: Simple Past Tense + Subjek Singular</strong></p><br>
-      <p>Subjek utama kalimat ini adalah <strong>"a stack"</strong> (singular). Frasa "of books" hanya menerangkan isi dari "stack", bukan mengubah subjeknya menjadi plural.</p><br>
-      <p>Keterangan waktu <strong>"during the fire accident"</strong> menunjukkan peristiwa di masa lampau &rarr; menggunakan <strong>Simple Past Tense</strong>.</p><br>
-      <p>Frasa <strong>"turn into"</strong> berarti "berubah menjadi". Bentuk Simple Past dari kata kerja reguler "turn" adalah <strong>"turned"</strong> (turn &rarr; turned, + ed).</p><br>
-      <p>Analisis opsi lain:<br>
-      &nbsp;&nbsp;&nbsp; <em>"Turns"</em> = Simple Present (tidak sesuai "during the accident")<br>
-      &nbsp;&nbsp;&nbsp; <em>"Turning"</em> = Present Participle (butuh auxiliary verb)<br>
-      &nbsp;&nbsp;&nbsp; <em>"Turn"</em> = bare infinitive / present (tidak sesuai past context)<br>
-      &nbsp;&nbsp;&nbsp; <em>"Turnage"</em> = bukan kata yang valid dalam bahasa Inggris</p><br>
-      <p>&#10003; <em>A stack of books <strong>turned</strong> into ashes during the fire accident.</em></p>
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>I</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Klausa Adverbial Membutuhkan Subjek</strong></p><br>
+      <p><strong>"Till the rain comes"</strong> adalah klausa adverbial waktu. Bagian setelah koma membutuhkan subjek dan verba.</p><br>
+      <p>Verba yang digunakan adalah <strong>"keep"</strong> (bare form). Untuk orang pertama tunggal (<strong>"I"</strong>), bentuk ini gramatikal: <em>"I keep."</em></p><br>
+      <p>"My friend keep" salah (seharusnya "keeps" untuk singular orang ketiga). "It keep" salah (seharusnya "keeps"). "Sometime" dan "Always" adalah keterangan, bukan subjek.</p><br>
+      <p>&#10003; <em>Till the rain comes, <strong>I</strong> keep my clothes outside.</em></p>
+    `
+  },
+  {
+    id: 7,
+    raw: "For many years, ___ is still haunted.",
+    opts: ["The place", "Till now", "After now", "To now", "When"],
+    answer: "The place",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The place</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Objek Preposisi Tidak Bisa Menjadi Subjek</strong></p><br>
+      <p><strong>"For many years"</strong> adalah frasa preposisi (preposisi: <em>for</em>, objek: <em>many years</em>). Frasa ini hanya keterangan waktu dan <strong>tidak bisa menjadi subjek.</strong></p><br>
+      <p>Verba <strong>"is"</strong> membutuhkan subjek singular. <strong>"The place"</strong> adalah satu-satunya noun phrase di antara pilihan yang dapat berfungsi sebagai subjek singular.</p><br>
+      <p>"Till now," "After now," dan "To now" adalah frasa keterangan waktu, bukan subjek. "When" adalah konjungsi, bukan subjek.</p><br>
+      <p>&#10003; <em>For many years, <strong>the place</strong> is still haunted.</em></p>
+    `
+  },
+  {
+    id: 8,
+    raw: "My house is across the bridge. (What does 'across the bridge' indicate?)",
+    opts: ["Behind this house", "Before this house", "Next to this house", "My house", "Many houses"],
+    answer: "My house",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>My house</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Fungsi Frasa Preposisi sebagai Keterangan</strong></p><br>
+      <p><strong>"Across the bridge"</strong> adalah frasa preposisi (preposisi: <em>across</em>, objek: <em>the bridge</em>). Dalam kalimat <em>"My house is across the bridge,"</em> frasa ini berfungsi sebagai <em>predicate complement</em> lokatif.</p><br>
+      <p>Frasa ini menerangkan <strong>posisi/lokasi</strong> dari subjek, yaitu <strong>"My house."</strong> Dengan kata lain, "across the bridge" mengindikasikan keberadaan (lokasi) dari "My house."</p><br>
+      <p>Kunci Skill 1: frasa preposisi <strong>TIDAK bisa menjadi subjek</strong> — ia hanya mendukung/menerangkan subjek yang nyata (<em>"My house"</em>).</p><br>
+      <p>&#10003; <em>My house <strong>[is indicated by]</strong> across the bridge.</em></p>
+    `
+  },
+  {
+    id: 9,
+    raw: "___, George, is attending the lecture.",
+    opts: ["Right now", "Happily", "Because of the time", "My friend", "Always"],
+    answer: "My friend",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>My friend</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive yang Memberikan Nama Spesifik</strong></p><br>
+      <p>Struktur kalimat ini menggunakan pola Skill 2: <strong>[Subjek], [appositive], [verba].</strong> Di sini, <strong>"George"</strong> adalah appositive yang memberikan nama spesifik untuk subjek.</p><br>
+      <p>Blank membutuhkan <em>noun phrase</em> sebagai subjek utama. <strong>"My friend"</strong> adalah satu-satunya noun phrase di antara pilihan yang dapat menjadi subjek kalimat.</p><br>
+      <p>Hasil: <em>"My friend, George, is attending the lecture."</em> = Temanku, George, sedang menghadiri kuliah.</p><br>
+      <p>Pilihan A, B, C, E (Right now, Happily, Because of the time, Always) adalah adverbia/frasa keterangan, bukan noun phrase.</p><br>
+      <p>&#10003; <em><strong>My friend,</strong> George, is attending the lecture.</em></p>
+    `
+  },
+  {
+    id: 10,
+    raw: "___, Sarah rarely misses her basketball shots.",
+    opts: ["An excellent basketball player", "An excellent basketball player is", "Sarah is an excellent basketball player", "Her excellent basketball play", "—"],
+    answer: "An excellent basketball player",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>An excellent basketball player</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive di Awal Kalimat</strong></p><br>
+      <p>Koma setelah blank menunjukkan struktur Skill 2 di mana blank adalah <em>appositive</em> yang menerangkan subjek <strong>"Sarah."</strong></p><br>
+      <p><strong>"An excellent basketball player"</strong> adalah noun phrase yang tepat sebagai appositive untuk Sarah. Maknanya: <em>Sarah, yang merupakan pemain basket yang hebat, jarang meleset.</em></p><br>
+      <p>Pilihan B menambahkan "is" sehingga menjadi klausa lengkap (tidak bisa jadi appositive). Pilihan C menyebut Sarah dua kali (redundan). Pilihan D ("Her excellent basketball play") merujuk pada permainan, bukan orangnya. Pilihan E kosong.</p><br>
+      <p>&#10003; <em><strong>An excellent basketball player,</strong> Sarah rarely misses her basketball shots.</em></p>
+    `
+  },
+  {
+    id: 11,
+    raw: "Sally, the best student in the class, ___ an A every examination.",
+    opts: ["Get", "Got", "Gotten", "Getting", "Are getting"],
+    answer: "Got",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Got</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive Tidak Mengubah Subjek</strong></p><br>
+      <p><strong>"The best student in the class"</strong> adalah appositive untuk <strong>"Sally."</strong> Jangan terkecoh — appositive ini <strong>tidak mengubah subjek.</strong> Subjek tetap <strong>"Sally"</strong> (singular).</p><br>
+      <p>Di antara opsi yang tersedia, <strong>"Got"</strong> (Simple Past, singular) adalah bentuk verba yang sesuai dengan subjek singular "Sally."</p><br>
+      <p>"Get" adalah bare form (tanpa -s untuk singular present). "Gotten" adalah past participle (butuh auxiliary). "Getting" adalah present participle (butuh auxiliary). "Are getting" menggunakan "are" yang merupakan bentuk plural.</p><br>
+      <p>&#10003; <em>Sally, the best student in the class, <strong>got</strong> an A every examination.</em></p>
+    `
+  },
+  {
+    id: 12,
+    raw: "A girl in a long skirt, ___ used to go out with me.",
+    opts: ["Daisy have", "Daisy are", "Daisy were", "Daisy will", "Daisy"],
+    answer: "Daisy",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Daisy</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive Menerangkan Subjek</strong></p><br>
+      <p><strong>"A girl in a long skirt"</strong> adalah appositive yang menerangkan subjek. Blank adalah subjek utama yang kemudian diterangkan oleh appositive tersebut.</p><br>
+      <p>Verba utama kalimat sudah ada: <strong>"used to go."</strong> Maka blank hanya perlu diisi subjek saja tanpa verba tambahan. <strong>"Daisy"</strong> (tanpa verba tambahan) adalah jawaban yang tepat.</p><br>
+      <p>Pilihan A–D (Daisy have/are/were/will) semuanya menambahkan verba yang menyebabkan dua predikat dalam satu klausa — konstruksi yang tidak gramatikal.</p><br>
+      <p>&#10003; <em>A girl in a long skirt, <strong>Daisy</strong> used to go out with me.</em></p>
+    `
+  },
+  {
+    id: 13,
+    raw: "Her hobby, ___, makes her famous in the school.",
+    opts: ["Sing a rock song", "Singing a rock song", "Sang a rock song", "Is singing a rock song", "Was singing a rock song"],
+    answer: "Singing a rock song",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Singing a rock song</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive Berupa Gerund Phrase</strong></p><br>
+      <p><strong>"Her hobby"</strong> adalah subjek dan blank adalah appositivenya. Appositive yang menerangkan "hobby" idealnya berupa <em>gerund phrase</em> (frasa kata kerja + -ing yang berfungsi sebagai kata benda).</p><br>
+      <p><strong>"Singing a rock song"</strong> (gerund phrase) secara tepat menerangkan jenis hobi yang dimaksud.</p><br>
+      <p>"Sing" adalah bare infinitive. "Sang" adalah Simple Past (bukan noun phrase). Pilihan D dan E menambahkan "is/was" sehingga membentuk predikat ganda yang tidak gramatikal dalam posisi appositive.</p><br>
+      <p>&#10003; <em>Her hobby, <strong>singing a rock song,</strong> makes her famous in the school.</em></p>
+    `
+  },
+  {
+    id: 14,
+    raw: "___, to sleep all day long, is the one that I'm waiting for.",
+    opts: ["On Sunday was", "My activity on Sunday", "Relaxing on Sunday is", "To relax on Sunday", "Really relax on Sunday"],
+    answer: "My activity on Sunday",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>My activity on Sunday</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Infinitive Phrase sebagai Appositive</strong></p><br>
+      <p><strong>"to sleep all day long"</strong> adalah infinitive phrase yang berfungsi sebagai appositive, menerangkan blank. Blank membutuhkan noun phrase sebagai subjek utama.</p><br>
+      <p><strong>"My activity on Sunday"</strong> adalah noun phrase yang tepat. Maknanya: <em>Aktivitasku di hari Minggu, yaitu tidur sepanjang hari, adalah yang aku tunggu.</em></p><br>
+      <p>Pilihan A menambahkan "was" (verba). Pilihan C menambahkan "is" (verba). Pilihan D "To relax on Sunday" menciptakan dua infinitive phrase berurutan yang janggal. Pilihan E bukan noun phrase yang gramatikal.</p><br>
+      <p>&#10003; <em><strong>My activity on Sunday,</strong> to sleep all day long, is the one that I'm waiting for.</em></p>
+    `
+  },
+  {
+    id: 15,
+    raw: "His job, ___, is touching my heart.",
+    opts: ["Help homeless people", "Helping homeless people", "Really helping homeless people", "Help homeless is people", "Is helping homeless people"],
+    answer: "Helping homeless people",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Helping homeless people</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Gerund Phrase sebagai Appositive</strong></p><br>
+      <p><strong>"His job"</strong> adalah subjek dan blank adalah appositivenya. Appositive yang menerangkan "job" harus berupa noun phrase atau gerund phrase.</p><br>
+      <p><strong>"Helping homeless people"</strong> (gerund phrase) secara tepat menerangkan jenis pekerjaan yang dimaksud.</p><br>
+      <p>"Help homeless people" adalah bare infinitive (bukan gerund). "Really helping" menambahkan adverbia yang janggal di posisi appositive. Pilihan D adalah konstruksi yang salah secara gramatikal. Pilihan E menambahkan "Is" sehingga membentuk predikat ganda.</p><br>
+      <p>&#10003; <em>His job, <strong>helping homeless people,</strong> is touching my heart.</em></p>
+    `
+  },
+  {
+    id: 16,
+    raw: "Afgan, a professional singer, ___ a very beautiful voice.",
+    opts: ["Has", "Is has", "Was has", "Was have", "Is have"],
+    answer: "Has",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Has</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive Tidak Mengubah Perjanjian Verba</strong></p><br>
+      <p><strong>"A professional singer"</strong> adalah appositive untuk <strong>"Afgan."</strong> Appositive ini tidak mengubah subjek — subjek tetap <strong>"Afgan"</strong> (singular, orang ketiga).</p><br>
+      <p>Untuk menyatakan kepemilikan dalam Simple Present Tense dengan subjek singular orang ketiga, verba yang digunakan adalah <strong>"has"</strong> (bukan "have" untuk plural/orang pertama/kedua).</p><br>
+      <p>Semua pilihan lain (Is has, Was has, Was have, Is have) adalah konstruksi ganda verba yang tidak gramatikal dalam bahasa Inggris.</p><br>
+      <p>&#10003; <em>Afgan, a professional singer, <strong>has</strong> a very beautiful voice.</em></p>
+    `
+  },
+  {
+    id: 17,
+    raw: "In front of the old library, ___ found an ancient manuscript.",
+    opts: ["Which is very old", "The researcher", "For many years", "Has been found", "A long time ago"],
+    answer: "The researcher",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The researcher</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Frasa Preposisi di Awal Kalimat</strong></p><br>
+      <p><strong>"In front of the old library"</strong> adalah frasa preposisi (preposisi: <em>in front of</em>, objek: <em>the old library</em>). Frasa ini adalah keterangan tempat dan <strong>tidak bisa menjadi subjek.</strong></p><br>
+      <p>Blank membutuhkan subjek nyata untuk verba "found." <strong>"The researcher"</strong> adalah satu-satunya noun phrase valid sebagai pelaku aksi "menemukan."</p><br>
+      <p>"Which is very old" adalah klausa relatif (bukan subjek utama). "For many years" dan "A long time ago" adalah keterangan waktu. "Has been found" adalah verba pasif.</p><br>
+      <p>&#10003; <em>In front of the old library, <strong>the researcher</strong> found an ancient manuscript.</em></p>
+    `
+  },
+  {
+    id: 18,
+    raw: "Before the examination starts, ___ should review the material.",
+    opts: ["In the classroom", "Every student", "Near the teacher", "Has reviewed", "Since yesterday"],
+    answer: "Every student",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Every student</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Klausa Adverbial Membutuhkan Subjek Nyata</strong></p><br>
+      <p><strong>"Before the examination starts"</strong> adalah klausa adverbial waktu. Klausa ini tidak dapat menjadi subjek kalimat utama.</p><br>
+      <p>Blank membutuhkan subjek untuk modal verba "should review." <strong>"Every student"</strong> adalah noun phrase yang tepat sebagai subjek.</p><br>
+      <p>"In the classroom" dan "Near the teacher" adalah frasa preposisi (keterangan tempat, bukan subjek). "Has reviewed" adalah verba. "Since yesterday" adalah frasa keterangan waktu.</p><br>
+      <p>&#10003; <em>Before the examination starts, <strong>every student</strong> should review the material.</em></p>
+    `
+  },
+  {
+    id: 19,
+    raw: "Under the heavy rain, ___ ran toward the nearest shelter.",
+    opts: ["With no umbrella", "Has been running", "The young girl", "After the storm", "For a moment"],
+    answer: "The young girl",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The young girl</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Objek Preposisi Bukan Subjek</strong></p><br>
+      <p><strong>"Under the heavy rain"</strong> adalah frasa preposisi (preposisi: <em>under</em>, objek: <em>the heavy rain</em>). Frasa ini adalah keterangan keadaan dan <strong>tidak bisa menjadi subjek.</strong></p><br>
+      <p>Blank membutuhkan subjek untuk verba "ran." <strong>"The young girl"</strong> adalah noun phrase yang valid sebagai pelaku aksi.</p><br>
+      <p>"With no umbrella" dan "For a moment" adalah frasa preposisi (keterangan, bukan subjek). "Has been running" adalah verba phrase. "After the storm" adalah frasa keterangan waktu.</p><br>
+      <p>&#10003; <em>Under the heavy rain, <strong>the young girl</strong> ran toward the nearest shelter.</em></p>
+    `
+  },
+  {
+    id: 20,
+    raw: "Throughout the entire journey, ___ never complained about the hardships.",
+    opts: ["Along the way", "Since the beginning", "Has been exploring", "The brave soldier", "During the night"],
+    answer: "The brave soldier",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The brave soldier</strong></span></div>
+      <p><strong>Konsep: Skill 1 — Frasa Preposisi sebagai Keterangan, Bukan Subjek</strong></p><br>
+      <p><strong>"Throughout the entire journey"</strong> adalah frasa preposisi (preposisi: <em>throughout</em>, objek: <em>the entire journey</em>). Frasa ini hanya keterangan dan <strong>tidak bisa menjadi subjek.</strong></p><br>
+      <p>Blank membutuhkan subjek untuk verba "never complained." <strong>"The brave soldier"</strong> adalah satu-satunya noun phrase valid di antara pilihan.</p><br>
+      <p>"Along the way" dan "During the night" adalah frasa keterangan. "Since the beginning" adalah frasa keterangan waktu. "Has been exploring" adalah verba phrase.</p><br>
+      <p>&#10003; <em>Throughout the entire journey, <strong>the brave soldier</strong> never complained about the hardships.</em></p>
+    `
+  },
+  {
+    id: 21,
+    raw: "___, the capital city of Indonesia, attracts millions of tourists every year.",
+    opts: ["Always crowded", "Being very modern", "Jakarta", "A big city is", "Located on Java"],
+    answer: "Jakarta",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Jakarta</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Proper Noun sebagai Subjek dengan Appositive</strong></p><br>
+      <p><strong>"The capital city of Indonesia"</strong> adalah appositive yang menerangkan blank. Blank membutuhkan nama kota (proper noun) yang kemudian diterangkan oleh appositive tersebut.</p><br>
+      <p><strong>"Jakarta"</strong> adalah jawaban tepat. Maknanya: <em>Jakarta, ibu kota Indonesia, menarik jutaan wisatawan setiap tahun.</em></p><br>
+      <p>"Always crowded" dan "Being very modern" adalah frasa deskriptif, bukan proper noun. "A big city is" menambahkan verba yang tidak perlu. "Located on Java" adalah participial phrase.</p><br>
+      <p>&#10003; <em><strong>Jakarta,</strong> the capital city of Indonesia, attracts millions of tourists every year.</em></p>
+    `
+  },
+  {
+    id: 22,
+    raw: "My teacher, ___, always gives very inspiring lessons.",
+    opts: ["She is very kind", "A highly experienced educator", "Has been teaching", "Who is famous", "Very dedicated"],
+    answer: "A highly experienced educator",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>A highly experienced educator</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Noun Phrase sebagai Appositive</strong></p><br>
+      <p><strong>"My teacher"</strong> adalah subjek dan blank adalah appositivenya. Appositive harus berupa noun phrase yang menerangkan/merename subjek.</p><br>
+      <p><strong>"A highly experienced educator"</strong> adalah noun phrase yang tepat sebagai appositive untuk "my teacher."</p><br>
+      <p>"She is very kind" adalah klausa lengkap (bukan appositive). "Has been teaching" adalah verba phrase. "Who is famous" adalah klausa relatif yang harus diletakkan setelah anteseden, bukan sebelumnya. "Very dedicated" adalah adjective phrase (bukan noun phrase).</p><br>
+      <p>&#10003; <em>My teacher, <strong>a highly experienced educator,</strong> always gives very inspiring lessons.</em></p>
+    `
+  },
+  {
+    id: 23,
+    raw: "___, a famous physicist, developed the theory of relativity.",
+    opts: ["Who was brilliant", "Born in Germany", "Albert Einstein", "Being a genius", "A genius who"],
+    answer: "Albert Einstein",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Albert Einstein</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Appositive Menerangkan Subjek</strong></p><br>
+      <p><strong>"A famous physicist"</strong> adalah appositive yang menerangkan blank. Blank membutuhkan nama orang (proper noun) sebagai subjek utama.</p><br>
+      <p><strong>"Albert Einstein"</strong> adalah jawaban tepat. Maknanya: <em>Albert Einstein, fisikawan terkenal, mengembangkan teori relativitas.</em></p><br>
+      <p>"Who was brilliant" adalah klausa relatif (harus setelah anteseden). "Born in Germany" adalah participial phrase. "Being a genius" adalah participial phrase. "A genius who" memulai klausa relatif yang tidak lengkap.</p><br>
+      <p>&#10003; <em><strong>Albert Einstein,</strong> a famous physicist, developed the theory of relativity.</em></p>
+    `
+  },
+  {
+    id: 24,
+    raw: "Her dream, ___, pushes her to study harder every single day.",
+    opts: ["Become a doctor", "Becoming a famous doctor", "Has become real", "Is becoming true", "Was once impossible"],
+    answer: "Becoming a famous doctor",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>Becoming a famous doctor</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Gerund Phrase sebagai Appositive untuk Noun Abstrak</strong></p><br>
+      <p><strong>"Her dream"</strong> adalah subjek dan blank adalah appositivenya. Appositive yang menerangkan "dream" (impian) idealnya berupa gerund phrase yang menjelaskan isi impian tersebut.</p><br>
+      <p><strong>"Becoming a famous doctor"</strong> (gerund phrase) secara tepat menerangkan impian yang dimaksud.</p><br>
+      <p>"Become a doctor" adalah bare infinitive tanpa "to." Pilihan C dan D menambahkan "has/is" sehingga membentuk predikat ganda yang tidak gramatikal di posisi appositive. "Was once impossible" bukan appositive yang menerangkan isi mimpi.</p><br>
+      <p>&#10003; <em>Her dream, <strong>becoming a famous doctor,</strong> pushes her to study harder every single day.</em></p>
+    `
+  },
+  {
+    id: 25,
+    raw: "The Amazon, ___, flows through several countries in South America.",
+    opts: ["It is very long", "Being very wide", "The longest river in the world", "Has much water", "Is very deep"],
+    answer: "The longest river in the world",
+    pemb: `
+      <div style="margin-bottom:13px"><span class="ans-pill">&#10003; Jawaban Benar: <strong>The longest river in the world</strong></span></div>
+      <p><strong>Konsep: Skill 2 — Noun Phrase Deskriptif sebagai Appositive</strong></p><br>
+      <p><strong>"The Amazon"</strong> adalah subjek dan blank adalah appositivenya. Appositive harus berupa noun phrase yang menerangkan/mendeskripsikan subjek.</p><br>
+      <p><strong>"The longest river in the world"</strong> adalah noun phrase deskriptif yang tepat sebagai appositive untuk "The Amazon."</p><br>
+      <p>"It is very long" adalah klausa lengkap (bukan appositive). "Being very wide" adalah participial phrase (bukan noun phrase). "Has much water" adalah verba phrase yang membentuk predikat ganda. "Is very deep" adalah verba phrase.</p><br>
+      <p>&#10003; <em>The Amazon, <strong>the longest river in the world,</strong> flows through several countries in South America.</em></p>
     `
   }
 ];
@@ -1271,7 +1523,7 @@ function showResult() {
   if (pct === 100) { trophy = '&#127942;'; title = 'Sempurna!';           grade = 'Nilai A+ — Penguasaan penuh! Luar biasa!'; }
   else if (pct >= 80){ trophy = '&#129351;'; title = 'Hasil Sangat Baik!'; grade = 'Nilai A — Pertahankan terus prestasimu!'; }
   else if (pct >= 60){ trophy = '&#129352;'; title = 'Cukup Baik!';        grade = 'Nilai B — Terus berlatih, kamu hampir menguasainya!'; }
-  else if (pct >= 40){ trophy = '&#129353;'; title = 'Perlu Lebih Banyak Latihan!'; grade = 'Nilai C — Pelajari kembali materi SVA ya!'; }
+  else if (pct >= 40){ trophy = '&#129353;'; title = 'Perlu Lebih Banyak Latihan!'; grade = 'Nilai C — Pelajari kembali materi Skill 1 & 2 ya!'; }
   else               { trophy = '&#128218;'; title = 'Semangat Belajar!';  grade = 'Nilai D — Jangan menyerah, ulangi latihan ini!'; }
 
   document.getElementById('r-trophy').innerHTML = trophy;
